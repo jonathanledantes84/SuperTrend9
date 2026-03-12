@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "SuperTrend Bybit Bot",
+  "version": "1.0.0",
+  "description": "Automated trading bot for Bybit Spot using SuperTrend.",
+  "permissions": ["storage", "alarms", "notifications"],
+  "host_permissions": ["https://api.bybit.com/*", "https://api-testnet.bybit.com/*"],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open SuperTrend Bot"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
